@@ -775,7 +775,7 @@ function updateCamera(dt){
   const forward=dx*sin(angle)+dz*cos(angle),side=Math.abs(dx*cos(angle)-dz*sin(angle))
   o.visible=!(forward>0&&side<max(4,forward*1.25)&&forward<r+6)
  }
- // The roofs on the camera side of the square drop away for a clear view of Ivan.
+ // The roofs on the camera side of the square drop away for a clear view of Phil.
  let occupied=[]
  for(let p of places){
   let [x,y,z]=project(p.pin),b=p.button
@@ -1130,7 +1130,7 @@ function sheet(tag,title,body){
  modal.scrollTop=0;$('#close').focus({preventScroll:true})
 }
 function briefing(){
- sheet('Flagey • Department of urgent pastries','The Waffle Directive','<p>A lobby wants to make it illegal to eat a waffle before posting a photo. You’re Ivan, the only policy officer who still orders breakfast without a tripod.</p><p><b>Win 51 votes</b> for the Right to Bite. Start at Flagey HQ, win over the market and the Commissioner, then track down the influencers behind the proposal.</p><div class="report"><b>Controls</b><br>Walk with WASD, arrows or the joystick. Click a person or building to walk there. Press Space to interact. Drag to turn, scroll to zoom, M for the map and R to return to the square.</div><small>A fictional Brussels comedy. The geography, parliamentary rules and officials have all been rearranged for pastry purposes.</small>'+actions(onward(),button('Restart case','restart')))
+ sheet('Flagey • Department of urgent pastries','The Waffle Directive','<p>A lobby wants to make it illegal to eat a waffle before posting a photo. You’re Phil, the only policy officer who still orders breakfast without a tripod.</p><p><b>Win 51 votes</b> for the Right to Bite. Start at Flagey HQ, win over the market and the Commissioner, then track down the influencers behind the proposal.</p><div class="report"><b>Controls</b><br>Walk with WASD, arrows or the joystick. Click a person or building to walk there. Press Space to interact. Drag to turn, scroll to zoom, M for the map and R to return to the square.</div><small>A fictional Brussels comedy. The geography, parliamentary rules and officials have all been rearranged for pastry purposes.</small>'+actions(onward(),button('Restart case','restart')))
 }
 function mapRows(){
  let s=[['Flagey HQ','Get your badge'],['Parliament','Defend your amendment'],['Schuman','Negotiate a compromise'],['Place Lux','Choose a press line'],['Christmas market','Work the waffle iron']]
@@ -1144,7 +1144,7 @@ function tallyView(){
 }
 function hq(){
  if(state.badge)return sheet('Flagey HQ • Reception','Your badge still works.','<q>Your next meeting is a preparatory meeting for a pre-meeting. I’ve marked it as optional, so attendance is mandatory.</q>'+actions(onward(),button('Check the votes','votes')))
- sheet('Flagey HQ • 08.59 • Incoming brief','Save breakfast.','<q>Ivan, the draft says every waffle needs a selfie before the first bite. Our legal team calls it “prior digital consent”. The waffles are getting cold.</q><p>You have <b>20 votes</b> from the Breakfast Caucus. You need <b>51</b> in Parliament.</p><p>Work the Christmas stall, get the Commissioner on side and find out who slipped in Article 4. Look for people with selfie sticks.</p>'+actions(button('Take your badge','badge')))
+ sheet('Flagey HQ • 08.59 • Incoming brief','Save breakfast.','<q>Phil, the draft says every waffle needs a selfie before the first bite. Our legal team calls it “prior digital consent”. The waffles are getting cold.</q><p>You have <b>20 votes</b> from the Breakfast Caucus. You need <b>51</b> in Parliament.</p><p>Work the Christmas stall, get the Commissioner on side and find out who slipped in Article 4. Look for people with selfie sticks.</p>'+actions(button('Take your badge','badge')))
 }
 function market(){
  if(state.market)return sheet('Christmas market • Chez Jo','The iron is closed.','<q>Brussels waffles are rectangular. Liège waffles are irregular. Our working group has agreed on a circle.</q>'+votes(state.market,'votes secured')+actions(onward()))
