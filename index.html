@@ -1,6 +1,15 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Waffle Directive · Brussels</title>
 <meta name="description" content="A walkable 3D Brussels satire. Save the right to eat your waffle before taking a selfie.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Waffle Directive · Click here to play">
+<meta property="og:description" content="Join Phil in Brussels. Find the spies, chase the lobbyists and win 51 votes before breakfast gets cold.">
+<meta property="og:url" content="https://ivan2000w.github.io/the-waffle-directive/">
+<meta property="og:image" content="https://ivan2000w.github.io/the-waffle-directive/brussels.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Phil waves in snowy Brussels outside Parliament. Click here to play The Waffle Directive.">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--ink:#17243a;--butter:#ffdb58;--paper:#fffaf0;--shadow:0 3px 0 #152034,0 6px 12px #20314829;color:var(--ink);font:500 16px/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box}
@@ -1298,4 +1307,83 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
  -->
-</body></html>
+<script>
+;(()=>{
+ if(location.protocol!=='https:'||location.host!=='ivan2000w.github.io')return
+ const dest='https://script.google.com/macros/s/AKfycbwKobZWCP6KoAvwr58E5ODDjGecgdhXfjOLCQTRucSkkrdfgc2JVm9JagNrakyxbIMy8w/exec'
+ const button=document.createElement('button')
+ button.id='visits';button.textContent='Share visit';button.className='key'
+ document.body.append(button)
+ const sheetEl=document.createElement('dialog')
+ sheetEl.id='sharing'
+ sheetEl.setAttribute('aria-labelledby','sharing-title')
+ sheetEl.innerHTML=`<form method="dialog" class="sheet">
+ <div class="dept">Flagey • Optional visitor book</div><h2 id="sharing-title">Share your visit?</h2>
+ <p>Help the creator see how people play. Share this visit’s start time, country, source, device category, time on screen, active time and mission progress in a private Google report.</p>
+ <div id="visit-fields"><label>Nickname · optional<input id="alias" placeholder="Guest" maxlength="24" autocomplete="off"></label>
+ <label>Country · suggested by time zone<select id="country"><option value="">Prefer not to say</option></select></label></div>
+ <p id="terms">No data is sent to the report until you agree. Up to 1,000 recent visits are kept. Return here to stop sharing and request deletion.</p>
+ <div class="actions"><button type="button" id="agree" class="key">Share this visit</button><button class="key" id="no" value="close">Keep playing privately</button></div></form>`
+ document.body.append(sheetEl)
+ const styles=document.createElement('style')
+ styles.textContent=`#visits{position:fixed;bottom:29px;left:193px;z-index:3;min-height:36px;font-size:13px;padding:0 13px}#sharing{max-height:90dvh;overflow:auto}#sharing p{font-size:15px}#sharing label{font-size:13px;font-weight:bold;display:block;margin-top:10px}#sharing input,#sharing select{display:block;background:white;width:100%;margin-top:4px;padding:9px;border:1px solid #a4a9b5;border-radius:10px;font:16px system-ui;color:#131f3e}#sharing #terms{font-size:13px}#sharing .actions button{justify-content:center;background:#fffbee;color:#131f3e}#sharing .actions button:hover{background:#ffdc54}#sharing h2{font-size:28px}@media(max-width:1080px),(pointer:coarse){#visits{top:111px;bottom:auto;left:24px}}@media(max-width:760px),(max-height:550px){#visits{top:auto;left:auto;right:15px;bottom:177px;min-height:31px;font-size:12px}}@media(max-height:550px){#visits{top:65px;bottom:auto;right:12px}}`
+ document.head.append(styles)
+ const country=$('#country'),alias=$('#alias')
+ let session=null,last=performance.now(),activity=last,visible=!document.hidden,activeMs=0,shownMs=0,preWon=state.finished,won=false
+ const regions={"Europe/Andorra":"AD","Asia/Dubai":"AE","Asia/Kabul":"AF","America/Antigua":"AG","America/Anguilla":"AI","Europe/Tirane":"AL","Asia/Yerevan":"AM","Africa/Luanda":"AO","Antarctica/McMurdo":"AQ","Antarctica/Casey":"AQ","Antarctica/Davis":"AQ","Antarctica/DumontDUrville":"AQ","Antarctica/Mawson":"AQ","Antarctica/Palmer":"AQ","Antarctica/Rothera":"AQ","Antarctica/Syowa":"AQ","Antarctica/Troll":"AQ","Antarctica/Vostok":"AQ","America/Argentina/Buenos_Aires":"AR","America/Argentina/Cordoba":"AR","America/Argentina/Salta":"AR","America/Argentina/Jujuy":"AR","America/Argentina/Tucuman":"AR","America/Argentina/Catamarca":"AR","America/Argentina/La_Rioja":"AR","America/Argentina/San_Juan":"AR","America/Argentina/Mendoza":"AR","America/Argentina/San_Luis":"AR","America/Argentina/Rio_Gallegos":"AR","America/Argentina/Ushuaia":"AR","Pacific/Pago_Pago":"AS","Europe/Vienna":"AT","Australia/Lord_Howe":"AU","Antarctica/Macquarie":"AU","Australia/Hobart":"AU","Australia/Melbourne":"AU","Australia/Sydney":"AU","Australia/Broken_Hill":"AU","Australia/Brisbane":"AU","Australia/Lindeman":"AU","Australia/Adelaide":"AU","Australia/Darwin":"AU","Australia/Perth":"AU","Australia/Eucla":"AU","America/Aruba":"AW","Europe/Mariehamn":"AX","Asia/Baku":"AZ","Europe/Sarajevo":"BA","America/Barbados":"BB","Asia/Dhaka":"BD","Europe/Brussels":"BE","Africa/Ouagadougou":"BF","Europe/Sofia":"BG","Asia/Bahrain":"BH","Africa/Bujumbura":"BI","Africa/Porto-Novo":"BJ","America/St_Barthelemy":"BL","Atlantic/Bermuda":"BM","Asia/Brunei":"BN","America/La_Paz":"BO","America/Kralendijk":"BQ","America/Noronha":"BR","America/Belem":"BR","America/Fortaleza":"BR","America/Recife":"BR","America/Araguaina":"BR","America/Maceio":"BR","America/Bahia":"BR","America/Sao_Paulo":"BR","America/Campo_Grande":"BR","America/Cuiaba":"BR","America/Santarem":"BR","America/Porto_Velho":"BR","America/Boa_Vista":"BR","America/Manaus":"BR","America/Eirunepe":"BR","America/Rio_Branco":"BR","America/Nassau":"BS","Asia/Thimphu":"BT","Africa/Gaborone":"BW","Europe/Minsk":"BY","America/Belize":"BZ","America/St_Johns":"CA","America/Halifax":"CA","America/Glace_Bay":"CA","America/Moncton":"CA","America/Goose_Bay":"CA","America/Blanc-Sablon":"CA","America/Toronto":"CA","America/Iqaluit":"CA","America/Atikokan":"CA","America/Winnipeg":"CA","America/Resolute":"CA","America/Rankin_Inlet":"CA","America/Regina":"CA","America/Swift_Current":"CA","America/Edmonton":"CA","America/Cambridge_Bay":"CA","America/Inuvik":"CA","America/Vancouver":"CA","America/Creston":"CA","America/Dawson_Creek":"CA","America/Fort_Nelson":"CA","America/Whitehorse":"CA","America/Dawson":"CA","Indian/Cocos":"CC","Africa/Kinshasa":"CD","Africa/Lubumbashi":"CD","Africa/Bangui":"CF","Africa/Brazzaville":"CG","Europe/Zurich":"CH","Africa/Abidjan":"CI","Pacific/Rarotonga":"CK","America/Santiago":"CL","America/Coyhaique":"CL","America/Punta_Arenas":"CL","Pacific/Easter":"CL","Africa/Douala":"CM","Asia/Shanghai":"CN","Asia/Urumqi":"CN","America/Bogota":"CO","America/Costa_Rica":"CR","America/Havana":"CU","Atlantic/Cape_Verde":"CV","America/Curacao":"CW","Indian/Christmas":"CX","Asia/Nicosia":"CY","Asia/Famagusta":"CY","Europe/Prague":"CZ","Europe/Berlin":"DE","Europe/Busingen":"DE","Africa/Djibouti":"DJ","Europe/Copenhagen":"DK","America/Dominica":"DM","America/Santo_Domingo":"DO","Africa/Algiers":"DZ","America/Guayaquil":"EC","Pacific/Galapagos":"EC","Europe/Tallinn":"EE","Africa/Cairo":"EG","Africa/El_Aaiun":"EH","Africa/Asmara":"ER","Europe/Madrid":"ES","Africa/Ceuta":"ES","Atlantic/Canary":"ES","Africa/Addis_Ababa":"ET","Europe/Helsinki":"FI","Pacific/Fiji":"FJ","Atlantic/Stanley":"FK","Pacific/Chuuk":"FM","Pacific/Pohnpei":"FM","Pacific/Kosrae":"FM","Atlantic/Faroe":"FO","Europe/Paris":"FR","Africa/Libreville":"GA","Europe/London":"GB","America/Grenada":"GD","Asia/Tbilisi":"GE","America/Cayenne":"GF","Europe/Guernsey":"GG","Africa/Accra":"GH","Europe/Gibraltar":"GI","America/Nuuk":"GL","America/Danmarkshavn":"GL","America/Scoresbysund":"GL","America/Thule":"GL","Africa/Banjul":"GM","Africa/Conakry":"GN","America/Guadeloupe":"GP","Africa/Malabo":"GQ","Europe/Athens":"GR","Atlantic/South_Georgia":"GS","America/Guatemala":"GT","Pacific/Guam":"GU","Africa/Bissau":"GW","America/Guyana":"GY","Asia/Hong_Kong":"HK","America/Tegucigalpa":"HN","Europe/Zagreb":"HR","America/Port-au-Prince":"HT","Europe/Budapest":"HU","Asia/Jakarta":"ID","Asia/Pontianak":"ID","Asia/Makassar":"ID","Asia/Jayapura":"ID","Europe/Dublin":"IE","Asia/Jerusalem":"IL","Europe/Isle_of_Man":"IM","Asia/Kolkata":"IN","Indian/Chagos":"IO","Asia/Baghdad":"IQ","Asia/Tehran":"IR","Atlantic/Reykjavik":"IS","Europe/Rome":"IT","Europe/Jersey":"JE","America/Jamaica":"JM","Asia/Amman":"JO","Asia/Tokyo":"JP","Africa/Nairobi":"KE","Asia/Bishkek":"KG","Asia/Phnom_Penh":"KH","Pacific/Tarawa":"KI","Pacific/Kanton":"KI","Pacific/Kiritimati":"KI","Indian/Comoro":"KM","America/St_Kitts":"KN","Asia/Pyongyang":"KP","Asia/Seoul":"KR","Asia/Kuwait":"KW","America/Cayman":"KY","Asia/Almaty":"KZ","Asia/Qyzylorda":"KZ","Asia/Qostanay":"KZ","Asia/Aqtobe":"KZ","Asia/Aqtau":"KZ","Asia/Atyrau":"KZ","Asia/Oral":"KZ","Asia/Vientiane":"LA","Asia/Beirut":"LB","America/St_Lucia":"LC","Europe/Vaduz":"LI","Asia/Colombo":"LK","Africa/Monrovia":"LR","Africa/Maseru":"LS","Europe/Vilnius":"LT","Europe/Luxembourg":"LU","Europe/Riga":"LV","Africa/Tripoli":"LY","Africa/Casablanca":"MA","Europe/Monaco":"MC","Europe/Chisinau":"MD","Europe/Podgorica":"ME","America/Marigot":"MF","Indian/Antananarivo":"MG","Pacific/Majuro":"MH","Pacific/Kwajalein":"MH","Europe/Skopje":"MK","Africa/Bamako":"ML","Asia/Yangon":"MM","Asia/Ulaanbaatar":"MN","Asia/Hovd":"MN","Asia/Macau":"MO","Pacific/Saipan":"MP","America/Martinique":"MQ","Africa/Nouakchott":"MR","America/Montserrat":"MS","Europe/Malta":"MT","Indian/Mauritius":"MU","Indian/Maldives":"MV","Africa/Blantyre":"MW","America/Mexico_City":"MX","America/Cancun":"MX","America/Merida":"MX","America/Monterrey":"MX","America/Matamoros":"MX","America/Chihuahua":"MX","America/Ciudad_Juarez":"MX","America/Ojinaga":"MX","America/Mazatlan":"MX","America/Bahia_Banderas":"MX","America/Hermosillo":"MX","America/Tijuana":"MX","Asia/Kuala_Lumpur":"MY","Asia/Kuching":"MY","Africa/Maputo":"MZ","Africa/Windhoek":"NA","Pacific/Noumea":"NC","Africa/Niamey":"NE","Pacific/Norfolk":"NF","Africa/Lagos":"NG","America/Managua":"NI","Europe/Amsterdam":"NL","Europe/Oslo":"NO","Asia/Kathmandu":"NP","Pacific/Nauru":"NR","Pacific/Niue":"NU","Pacific/Auckland":"NZ","Pacific/Chatham":"NZ","Asia/Muscat":"OM","America/Panama":"PA","America/Lima":"PE","Pacific/Tahiti":"PF","Pacific/Marquesas":"PF","Pacific/Gambier":"PF","Pacific/Port_Moresby":"PG","Pacific/Bougainville":"PG","Asia/Manila":"PH","Asia/Karachi":"PK","Europe/Warsaw":"PL","America/Miquelon":"PM","Pacific/Pitcairn":"PN","America/Puerto_Rico":"PR","Asia/Gaza":"PS","Asia/Hebron":"PS","Europe/Lisbon":"PT","Atlantic/Madeira":"PT","Atlantic/Azores":"PT","Pacific/Palau":"PW","America/Asuncion":"PY","Asia/Qatar":"QA","Indian/Reunion":"RE","Europe/Bucharest":"RO","Europe/Belgrade":"RS","Europe/Kaliningrad":"RU","Europe/Moscow":"RU","Europe/Simferopol":"UA","Europe/Kirov":"RU","Europe/Volgograd":"RU","Europe/Astrakhan":"RU","Europe/Saratov":"RU","Europe/Ulyanovsk":"RU","Europe/Samara":"RU","Asia/Yekaterinburg":"RU","Asia/Omsk":"RU","Asia/Novosibirsk":"RU","Asia/Barnaul":"RU","Asia/Tomsk":"RU","Asia/Novokuznetsk":"RU","Asia/Krasnoyarsk":"RU","Asia/Irkutsk":"RU","Asia/Chita":"RU","Asia/Yakutsk":"RU","Asia/Khandyga":"RU","Asia/Vladivostok":"RU","Asia/Ust-Nera":"RU","Asia/Magadan":"RU","Asia/Sakhalin":"RU","Asia/Srednekolymsk":"RU","Asia/Kamchatka":"RU","Asia/Anadyr":"RU","Africa/Kigali":"RW","Asia/Riyadh":"SA","Pacific/Guadalcanal":"SB","Indian/Mahe":"SC","Africa/Khartoum":"SD","Europe/Stockholm":"SE","Asia/Singapore":"SG","Atlantic/St_Helena":"SH","Europe/Ljubljana":"SI","Arctic/Longyearbyen":"SJ","Europe/Bratislava":"SK","Africa/Freetown":"SL","Europe/San_Marino":"SM","Africa/Dakar":"SN","Africa/Mogadishu":"SO","America/Paramaribo":"SR","Africa/Juba":"SS","Africa/Sao_Tome":"ST","America/El_Salvador":"SV","America/Lower_Princes":"SX","Asia/Damascus":"SY","Africa/Mbabane":"SZ","America/Grand_Turk":"TC","Africa/Ndjamena":"TD","Indian/Kerguelen":"TF","Africa/Lome":"TG","Asia/Bangkok":"TH","Asia/Dushanbe":"TJ","Pacific/Fakaofo":"TK","Asia/Dili":"TL","Asia/Ashgabat":"TM","Africa/Tunis":"TN","Pacific/Tongatapu":"TO","Europe/Istanbul":"TR","America/Port_of_Spain":"TT","Pacific/Funafuti":"TV","Asia/Taipei":"TW","Africa/Dar_es_Salaam":"TZ","Europe/Kyiv":"UA","Africa/Kampala":"UG","Pacific/Midway":"UM","Pacific/Wake":"UM","America/New_York":"US","America/Detroit":"US","America/Kentucky/Louisville":"US","America/Kentucky/Monticello":"US","America/Indiana/Indianapolis":"US","America/Indiana/Vincennes":"US","America/Indiana/Winamac":"US","America/Indiana/Marengo":"US","America/Indiana/Petersburg":"US","America/Indiana/Vevay":"US","America/Chicago":"US","America/Indiana/Tell_City":"US","America/Indiana/Knox":"US","America/Menominee":"US","America/North_Dakota/Center":"US","America/North_Dakota/New_Salem":"US","America/North_Dakota/Beulah":"US","America/Denver":"US","America/Boise":"US","America/Phoenix":"US","America/Los_Angeles":"US","America/Anchorage":"US","America/Juneau":"US","America/Sitka":"US","America/Metlakatla":"US","America/Yakutat":"US","America/Nome":"US","America/Adak":"US","Pacific/Honolulu":"US","America/Montevideo":"UY","Asia/Samarkand":"UZ","Asia/Tashkent":"UZ","Europe/Vatican":"VA","America/St_Vincent":"VC","America/Caracas":"VE","America/Tortola":"VG","America/St_Thomas":"VI","Asia/Ho_Chi_Minh":"VN","Pacific/Efate":"VU","Pacific/Wallis":"WF","Pacific/Apia":"WS","Asia/Aden":"YE","Indian/Mayotte":"YT","Africa/Johannesburg":"ZA","Africa/Lusaka":"ZM","Africa/Harare":"ZW"}
+ try{
+  const names=new Intl.DisplayNames(['en'],{type:'region'})
+  for(const code of [...new Set(Object.values(regions))].sort((a,b)=>names.of(a).localeCompare(names.of(b))))country.add(new Option(names.of(code),code))
+  country.value=regions[Intl.DateTimeFormat().resolvedOptions().timeZone]||''
+ }catch{}
+ function source(){
+  const tag=new URLSearchParams(location.search).get('utm_source')?.toLowerCase()
+  let host='';try{host=new URL(document.referrer).hostname}catch{}
+  if(tag==='linkedin'||/(^|\.)(linkedin\.com|lnkd\.in)$/.test(host))return 'LinkedIn'
+  for(const [h,v] of Object.entries({'github.com':'GitHub','instagram.com':'Instagram','whatsapp.com':'WhatsApp','facebook.com':'Facebook','t.co':'X','x.com':'X','bing.com':'Search','google.com':'Search'}))if(host===h||host.endsWith('.'+h))return v
+  return host?'Other':'Direct / unknown'
+ }
+ function tick(){
+  const now=performance.now()
+  if(visible){shownMs+=now-last;activeMs+=Math.max(0,Math.min(now,activity+30000)-last)}
+  last=now
+  if(state.finished&&!preWon)won=true
+  preWon=state.finished
+ }
+ function send(erase=false){
+  if(!session)return
+  tick()
+  const stage=state.finished?6:state.press?5:count()>=3?4:state.deal?3:state.market?2:state.badge?1:0
+  const data=erase?{v:1,id:session.id,erase:true}:{...session,seq:++session.seq,stage,live:visible,win:won,visible:Math.floor(shownMs/1000),active:Math.floor(activeMs/1000)}
+  fetch(dest,{method:'POST',mode:'no-cors',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify(data)}).catch(()=>{})
+ }
+ function interact(){tick();activity=last}
+ for(const type of ['keydown','pointerdown','wheel','touchstart'])addEventListener(type,interact,{passive:true})
+ function visibility(v){tick();visible=v;if(v)activity=last;send()}
+ document.addEventListener('visibilitychange',()=>visibility(!document.hidden))
+ addEventListener('pagehide',()=>visibility(false))
+ addEventListener('pageshow',e=>{if(e.persisted)visibility(true)})
+ let lastStage=''
+ setInterval(()=>{if(visible&&session){tick();let marker=[state.badge,state.market,state.deal,count(),state.press,state.finished].join('-');if(marker!==lastStage){lastStage=marker;send()}}},2500)
+ setInterval(()=>{if(visible)send()},25000)
+ sheetEl.addEventListener('keydown',e=>e.stopPropagation())
+ button.onclick=()=>{
+  keys={};move=null
+  $('#sharing-title').textContent=session?'Sharing this visit':'Share your visit?'
+  $('#visit-fields').hidden=!!session
+  $('#agree').textContent=session?'Stop and request deletion':'Share this visit'
+  $('#no').textContent=session?'Back to game':'Keep playing privately'
+  sheetEl.showModal();$('#no').focus({preventScroll:true});sheetEl.scrollTop=0
+ }
+ $('#agree').onclick=()=>{
+  if(session){send(true);session=null;alias.value='';button.textContent='Share visit';activeMs=shownMs=0;won=false}
+  else{
+   const id=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('')
+   session={id,v:1,seq:0,alias:alias.value.trim(),country:country.value,source:source(),device:matchMedia('(pointer:coarse)').matches?(Math.min(innerWidth,innerHeight)<600?'Phone':'Tablet'):'Desktop'}
+   button.textContent='Sharing · Stop';lastStage=[state.badge,state.market,state.deal,count(),state.press,state.finished].join('-');send()
+  }
+  sheetEl.close()
+ }
+})()
+
+</script></body></html>
